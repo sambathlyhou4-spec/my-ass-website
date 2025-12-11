@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angkor Wat - Discover Cambodia</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Internal CSS for Angkor Wat Page */
+        .temple-hero {
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                        url('https://images.unsplash.com/photo-1548013146-72479768bada?w=1600') center/cover;
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            margin-bottom: 50px;
+            border-radius: 20px;
+        }
+        
+        .temple-hero h1 {
+            font-size: 4em;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.7);
+            color: white;
+        }
+        
+        .temple-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .temple-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .temple-card:hover {
+            transform: translateY(-8px);
+        }
+        
+        .temple-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        
+        .temple-card-body {
+            padding: 25px;
+        }
+        
+        .temple-rating {
+            color: #ffd700;
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+        
+        .visit-info {
+            background: linear-gradient(135deg, #d4a574 0%, #8b6f47 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin: 40px 0;
+        }
+        
+        .visit-info h3 {
+            color: white;
+        }
+        
+        .timeline {
+            position: relative;
+            padding: 40px 0;
+            margin: 40px 0;
+        }
+        
+        .timeline-item {
+            position: relative;
+            padding-left: 60px;
+            margin-bottom: 40px;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            width: 3px;
+            height: 100%;
+            background: #d4a574;
+        }
+        
+        .timeline-marker {
+            position: absolute;
+            left: 10px;
+            top: 0;
+            width: 25px;
+            height: 25px;
+            background: #8b6f47;
+            border-radius: 50%;
+            border: 3px solid #d4a574;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🏛️ Discover Cambodia</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="angkor-wat.html" class="active">Angkor Wat</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="cuisine.html">Cuisine</a></li>
+                <li><a href="activities.html">Activities</a></li>
+                <li><a href="planning.html">Planning</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="temple-hero">
+            <div>
+                <h1>Angkor Wat</h1>
+                <p style="font-size: 1.5em;">The World's Largest Religious Monument</p>
+            </div>
+        </div>
+        <div class="content-section">
+            <h2>The Crown Jewel of Cambodia</h2>
+            <p>Angkor Wat is not just a temple; it's a masterpiece of architecture, a symbol of Khmer civilization, and a UNESCO World Heritage Site. Built in the early 12th century by King Suryavarman II, this magnificent structure was originally dedicated to the Hindu god Vishnu before gradually transforming into a Buddhist temple.</p>
+            
+            <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=1200" alt="Angkor Wat Temple" class="featured-image">
+            
+            <p>Covering an area of over 162 hectares (400 acres), Angkor Wat represents the pinnacle of Khmer architecture. Its five towers symbolize Mount Meru, the home of Hindu gods, while the surrounding moat represents the cosmic ocean. Every stone tells a story, with intricate bas-reliefs depicting epic Hindu narratives like the Churning of the Ocean of Milk.</p>
+
+            <h3>Historical Timeline</h3>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <h4>1113-1150 AD: Construction Era</h4>
+                    <p>King Suryavarman II commissions the construction of Angkor Wat as his state temple and eventual mausoleum. The project employs thousands of workers and artisans.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <h4>12th-13th Century: Hindu Temple</h4>
+                    <p>Angkor Wat serves as a major Hindu temple dedicated to Vishnu, featuring elaborate carvings and religious ceremonies.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <h4>14th Century: Buddhist Transformation</h4>
+                    <p>The temple gradually transitions from Hindu to Theravada Buddhism, which remains its primary religious affiliation today.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <h4>1992: UNESCO Recognition</h4>
+                    <p>Angkor Wat receives UNESCO World Heritage Site status, recognizing its universal cultural significance.</p>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-title">Must-See Temples in Angkor Park</h2>
+        
+        <div class="temple-grid">
+            <div class="temple-card">
+                <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=500" alt="Angkor Wat">
+                <div class="temple-card-body">
+                    <h3>🏛️ Angkor Wat</h3>
+                    <div class="temple-rating">★★★★★</div>
+                    <p><strong>The Main Temple</strong></p>
+                    <p>The largest religious monument in the world. Best visited at sunrise for breathtaking views and fewer crowds.</p>
+                    <p><strong>Time needed:</strong> 2-3 hours</p>
+                    <p><strong>Best time:</strong> Sunrise (5:30 AM)</p>
+                </div>
+            </div>
+
+            <div class="temple-card">
+                <img src="https://images.unsplash.com/photo-1563656353898-febc9270a0f5?w=500" alt="Bayon Temple">
+                <div class="temple-card-body">
+                    <h3>😊 Bayon Temple</h3>
+                    <div class="temple-rating">★★★★★</div>
+                    <p><strong>Temple of Faces</strong></p>
+                    <p>Famous for its 216 massive stone faces smiling down from 54 towers. The central temple of Angkor Thom.</p>
+                    <p><strong>Time needed:</strong> 1-2 hours</p>
+                    <p><strong>Best time:</strong> Midday (better lighting)</p>
+                </div>
+            </div>
+            <div class="temple-card">
+                <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=500" alt="Ta Prohm">
+                <div class="temple-card-body">
+                    <h3>🌳 Ta Prohm</h3>
+                    <div class="temple-rating">★★★★★</div>
+                    <p><strong>Jungle Temple</strong></p>
+                    <p>Where nature meets architecture - massive tree roots engulf ancient stone structures. Featured in Tomb Raider movie.</p>
+                    <p><strong>Time needed:</strong> 1-2 hours</p>
+                    <p><strong>Best time:</strong> Early morning or late afternoon</p>
+                </div>
+            </div>
+
+            <div class="temple-card">
+                <img src="https://images.unsplash.com/photo-1528127269322-539801943592?w=500" alt="Banteay Srei">
+                <div class="temple-card-body">
+                    <h3>💎 Banteay Srei</h3>
+                    <div class="temple-rating">★★★★☆</div>
+                    <p><strong>Citadel of Women</strong></p>
+                    <p>Known for its intricate pink sandstone carvings and smaller, more intimate scale. One of the best-preserved temples.</p>
+                    <p><strong>Time needed:</strong> 1 hour</p>
+                    <p><strong>Best time:</strong> Morning or afternoon</p>
+                </div>
+            </div>
+
+            <div class="temple-card">
+                <img src="https://images.unsplash.com/photo-1604421086995-33e2d6a82d10?w=500" alt="Angkor Thom">
+                <div class="temple-card-body">
+                    <h3>🏰 Angkor Thom</h3>
+                    <div class="temple-rating">★★★★★</div>
+                    <p><strong>The Great City</strong></p>
+                    <p>A fortified city with massive gates featuring four-faced towers. Contains Bayon Temple and other important structures.</p>
+                    <p><strong>Time needed:</strong> 2-3 hours</p>
+                    <p><strong>Best time:</strong> Morning</p>
+                </div>
+            </div>
+
+            <div class="temple-card">
+                <img src="https://images.unsplash.com/photo-1571566882372-1598d88abd90?w=500" alt="Preah Khan">
+                <div class="temple-card-body">
+                    <h3>⚔️ Preah Khan</h3>
+                    <div class="temple-rating">★★★★☆</div>
+                    <p><strong>Sacred Sword</strong></p>
+                    <p>A sprawling temple complex with atmospheric corridors and galleries. Less crowded than major temples.</p>
+                    <p><strong>Time needed:</strong> 1-2 hours</p>
+                    <p><strong>Best time:</strong> Late afternoon</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="visit-info">
+            <h2>Planning Your Visit</h2>
+            <div class="grid-2">
+                <div>
+                    <h3>Ticket Information</h3>
+                    <ul class="feature-list" style="border-left-color: white;">
+                        <li><strong>1-Day Pass:</strong> $37 USD</li>
+                        <li><strong>3-Day Pass:</strong> $62 USD (valid for 10 days)</li>
+                        <li><strong>7-Day Pass:</strong> $72 USD (valid for 1 month)</li>
+                        <li><strong>Children under 12:</strong> Free</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>What to Bring</h3>
+                    <ul class="feature-list" style="border-left-color: white;">
+                        <li>✓ Comfortable walking shoes</li>
+                        <li>✓ Sunscreen and hat</li>
+                        <li>✓ Water bottle (refill stations available)</li>
+                        <li>✓ Modest clothing (shoulders and knees covered)</li>
+                        <li>✓ Camera with extra batteries</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="content-section">
+            <h2>Suggested Itineraries</h2>
+            
+            <div class="tip-box">
+                <h4>🌅 One Day Temple Tour</h4>
+                <p><strong>5:30 AM:</strong> Angkor Wat sunrise</p>
+                <p><strong>7:30 AM:</strong> Explore Angkor Wat interior</p>
+                <p><strong>10:00 AM:</strong> Visit Angkor Thom & Bayon</p>
+                <p><strong>12:00 PM:</strong> Lunch break</p>
+                <p><strong>2:00 PM:</strong> Ta Prohm (jungle temple)</p>
+                <p><strong>4:30 PM:</strong> Pre Rup or Phnom Bakheng for sunset</p>
+            </div>
+
+            <div class="tip-box">
+                <h4>🏛️ Three Day Temple Tour</h4>
+                <p><strong>Day 1:</strong> Angkor Wat, Angkor Thom, Bayon, Ta Prohm</p>
+                <p><strong>Day 2:</strong> Outer temples - Banteay Srei, Banteay Samre, East Mebon</p>
+                <p><strong>Day 3:</strong> Grand Circuit - Preah Khan, Neak Pean, Ta Som, Pre Rup</p>
+            </div>
+
+            <div class="warning-box">
+                <h4>⚠️ Important Tips</h4>
+                <p>• Dress modestly - temples are sacred religious sites</p>
+                <p>• Stay hydrated - Cambodia's heat can be intense</p>
+                <p>• Hire a licensed guide for deeper historical insight</p>
+                <p>• Avoid touching ancient carvings and structures</p>
+                <p>• Book accommodations in Siem Reap near Old Market area</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Discover Cambodia</h3>
+                    <p>Your ultimate guide to exploring the Kingdom of Wonder</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="planning.html">Travel Planning</a></li>
+                        <li><a href="gallery.html">Photo Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: info@discovercambodia.com</p>
+                    <p>Follow us on social media</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Discover Cambodia. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

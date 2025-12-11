@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Discover Cambodia</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Internal CSS for About Page */
+        .about-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            border-radius: 20px;
+            margin-bottom: 50px;
+        }
+        
+        .about-hero h1 {
+            font-size: 3.5em;
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        .mission-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .mission-card {
+            text-align: center;
+            padding: 40px 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .mission-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .mission-icon {
+            font-size: 4em;
+            margin-bottom: 20px;
+        }
+        
+        .team-member {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 25px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .team-member img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        
+        .team-info h3 {
+            color: #8b6f47;
+            margin-bottom: 5px;
+        }
+        
+        .team-role {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🏛️ Discover Cambodia</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="angkor-wat.html">Angkor Wat</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="cuisine.html">Cuisine</a></li>
+                <li><a href="activities.html">Activities</a></li>
+                <li><a href="planning.html">Planning</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="about-hero">
+            <h1>About Discover Cambodia</h1>
+            <p style="font-size: 1.3em; max-width: 800px; margin: 0 auto;">
+                Your trusted companion for exploring the Kingdom of Wonder since 2015
+            </p>
+        </div>
+
+        <div class="content-section">
+            <h2>Our Story</h2>
+            <p>Discover Cambodia was born from a passion for travel and a deep love for this incredible country. Founded in 2015 by a group of travel enthusiasts and Cambodia experts, our mission has always been to showcase the beauty, culture, and warmth of Cambodia to travelers from around the world.</p>
+            
+            <p>What started as a small travel blog has grown into a comprehensive resource for anyone planning to visit Cambodia. We've personally explored every corner of this amazing country, from the ancient temples of Angkor to the pristine beaches of the south, from bustling city markets to remote jungle villages.</p>
+
+<p>Our team consists of experienced travelers, local guides, photographers, and cultural experts who are passionate about sharing authentic Cambodia experiences. We believe in responsible tourism that benefits local communities while preserving Cambodia's natural beauty and cultural heritage.</p>
+        </div>
+
+        <h2 class="section-title">Our Mission</h2>
+        <div class="mission-cards">
+            <div class="mission-card">
+                <div class="mission-icon">🗺️</div>
+                <h3>Inspire Travel</h3>
+                <p>We aim to inspire travelers to discover Cambodia's hidden gems and famous landmarks alike, creating unforgettable memories.</p>
+            </div>
+            
+            <div class="mission-card">
+                <div class="mission-icon">📚</div>
+                <h3>Provide Information</h3>
+                <p>Offering accurate, up-to-date, and comprehensive travel information to help you plan the perfect Cambodia adventure.</p>
+            </div>
+            
+            <div class="mission-card">
+                <div class="mission-icon">🤝</div>
+                <h3>Support Communities</h3>
+                <p>Promoting responsible tourism that supports local businesses and preserves Cambodian culture and environment.</p>
+            </div>
+            
+            <div class="mission-card">
+                <div class="mission-icon">🌟</div>
+                <h3>Share Experiences</h3>
+                <p>Connecting travelers with authentic experiences and creating a community of Cambodia enthusiasts.</p>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>Our Values</h2>
+            
+            <div class="grid-2">
+                <div>
+                    <ul class="feature-list">
+                        <li><strong>Authenticity:</strong> We share genuine experiences and honest recommendations based on our extensive travels throughout Cambodia.</li>
+                        <li><strong>Respect:</strong> We deeply respect Cambodian culture, traditions, and local communities, promoting cultural sensitivity in all our content.</li>
+                        <li><strong>Sustainability:</strong> We advocate for responsible tourism practices that minimize environmental impact and benefit local people.</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul class="feature-list">
+                        <li><strong>Quality:</strong> We maintain high standards in all our content, ensuring accuracy and usefulness for our readers.</li>
+                        <li><strong>Independence:</strong> Our recommendations are unbiased and based solely on quality and value to travelers.</li>
+                        <li><strong>Community:</strong> We foster a welcoming community of travelers who share experiences and support one another.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>Meet Our Team</h2>
+            
+            <div class="team-member">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200" alt="Team Member">
+                <div class="team-info">
+                    <h3>David Chen</h3>
+                    <p class="team-role">Founder & Chief Explorer</p>
+                    <p>David has been exploring Cambodia for over 15 years and has visited every province in the country. His passion for Khmer history and culture drives our mission to share Cambodia's wonders with the world.</p>
+                </div>
+            </div>
+            
+            <div class="team-member">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200" alt="Team Member">
+
+
+<div class="team-info">
+                    <h3>Sophea Kem</h3>
+                    <p class="team-role">Cultural Ambassador & Content Director</p>
+                    <p>Born and raised in Siem Reap, Sophea brings invaluable local knowledge and cultural insights. She ensures our content accurately represents Cambodian traditions and contemporary life.</p>
+                </div>
+            </div>
+            
+            <div class="team-member">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200" alt="Team Member">
+                <div class="team-info">
+                    <h3>Michael Thompson</h3>
+                    <p class="team-role">Photography Director</p>
+                    <p>With a keen eye for capturing Cambodia's beauty, Michael has documented thousands of locations across the country. His photography brings our content to life and inspires travelers worldwide.</p>
+                </div>
+            </div>
+            
+            <div class="team-member">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200" alt="Team Member">
+                <div class="team-info">
+                    <h3>Emma Wilson</h3>
+                    <p class="team-role">Travel Planning Expert</p>
+                    <p>Emma specializes in creating customized itineraries and providing practical travel advice. Her attention to detail ensures travelers have smooth, memorable Cambodia experiences.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <h2>By the Numbers</h2>
+            <div class="grid-2">
+                <div class="text-center">
+                    <h3 style="color: white; font-size: 3em; margin-bottom: 10px;">500+</h3>
+                    <p>Destinations Explored</p>
+                </div>
+                <div class="text-center">
+                    <h3 style="color: white; font-size: 3em; margin-bottom: 10px;">10,000+</h3>
+                    <p>Photos Captured</p>
+                </div>
+                <div class="text-center">
+                    <h3 style="color: white; font-size: 3em; margin-bottom: 10px;">250,000+</h3>
+                    <p>Travelers Helped</p>
+                </div>
+                <div class="text-center">
+                    <h3 style="color: white; font-size: 3em; margin-bottom: 10px;">9 Years</h3>
+                    <p>Of Expertise</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>Our Commitment to Responsible Tourism</h2>
+            <p>We believe tourism should benefit both travelers and local communities. That's why we:</p>
+            
+            <ul class="feature-list">
+                <li>Promote ethical animal sanctuaries and discourage exploitative animal tourism</li>
+                <li>Recommend locally-owned accommodations, restaurants, and tour operators</li>
+                <li>Encourage cultural sensitivity and respect for local customs</li>
+                <li>Advocate for environmental conservation and sustainable travel practices</li>
+                <li>Support social enterprises that empower disadvantaged communities</li>
+                <li>Educate travelers about Cambodia's history, including difficult periods, with sensitivity</li>
+                <li>Partner with organizations working to preserve Cambodia's cultural heritage</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>Awards & Recognition</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-content">
+                        <h3>🏆 Best Travel Blog 2023</h3>
+                        <p>Southeast Asia Travel Awards</p>
+
+Sn Pich, [12/10/2025 10:20 PM]
+</div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3>🌟 Responsible Tourism Award</h3>
+                        <p>Cambodia Tourism Board</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3>📸 Photography Excellence</h3>
+                        <p>Travel Photography Association</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="warning-box" style="background: #d4edda; border-color: #28a745;">
+            <h3>Get Involved</h3>
+            <p>We're always looking to connect with fellow Cambodia enthusiasts! Whether you're a traveler with a story to share, a photographer wanting to contribute images, or a local business owner interested in partnership opportunities, we'd love to hear from you.</p>
+            <p style="margin-top: 15px;"><a href="contact.html" class="btn">Contact Us</a></p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Discover Cambodia</h3>
+                    <p>Your ultimate guide to exploring the Kingdom of Wonder</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="planning.html">Travel Planning</a></li>
+                        <li><a href="gallery.html">Photo Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: info@discovercambodia.com</p>
+                    <p>Follow us on social media</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Discover Cambodia. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

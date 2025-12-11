@@ -1,0 +1,340 @@
+Sn Pich, [12/10/2025 10:07 PM]
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambodian Cuisine - Discover Cambodia</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Internal CSS for Cuisine Page */
+        .dish-showcase {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+        
+        .dish-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .dish-card:hover {
+            transform: scale(1.03);
+        }
+        
+        .dish-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .dish-info {
+            padding: 20px;
+        }
+        
+        .dish-name {
+            color: #8b6f47;
+            font-size: 1.4em;
+            margin-bottom: 10px;
+        }
+        
+        .spice-level {
+            display: inline-block;
+            padding: 5px 12px;
+            background: #ff6b6b;
+            color: white;
+            border-radius: 15px;
+            font-size: 0.85em;
+            margin: 10px 0;
+        }
+        
+        .spice-mild {
+            background: #51cf66;
+        }
+        
+        .spice-medium {
+            background: #ffa500;
+        }
+        
+        .spice-hot {
+            background: #ff6b6b;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🏛️ Discover Cambodia</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="angkor-wat.html">Angkor Wat</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="cuisine.html" class="active">Cuisine</a></li>
+                <li><a href="activities.html">Activities</a></li>
+                <li><a href="planning.html">Planning</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 class="section-title">Cambodian Cuisine</h1>
+        <p class="section-description">
+            Khmer cuisine is a delightful blend of flavors influenced by Thai, Vietnamese, 
+            Chinese, and French cooking, yet distinctly unique. From aromatic curries to 
+            fresh spring rolls, discover the tastes that make Cambodia a food lover's paradise.
+        </p>
+
+        <div class="content-section">
+            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1200" alt="Cambodian Food" class="featured-image">
+            
+            <h2>🍜 Essential Characteristics of Khmer Cuisine</h2>
+            <p>Cambodian food is characterized by its subtle flavors, fresh herbs, and aromatic spices. Unlike its neighboring countries, Khmer cuisine tends to be milder, relying more on herbs like lemongrass, galangal, and kaffir lime leaves rather than excessive heat from chilies.</p>
+            
+            <p>Key ingredients include prahok (fermented fish paste), rice (the staple food), freshwater fish, coconut milk, palm sugar, and an abundance of tropical vegetables and fruits. The cuisine reflects Cambodia's agricultural heritage and abundant natural resources.</p>
+        </div>
+
+        <h2 class="section-title">Must-Try Cambodian Dishes</h2>
+
+<div class="dish-showcase">
+            <div class="dish-card">
+                <img src="https://images.unsplash.com/photo-1551782450-17144efb9c50?w=500" alt="Fish Amok">
+                <div class="dish-info">
+                    <h3 class="dish-name">🥘 Fish Amok</h3>
+                    <span class="spice-level spice-mild">Mild</span>
+                    <p><strong>Cambodia's National Dish</strong></p>
+                    <p>Steamed fish curry with coconut cream, lemongrass, and aromatic spices, wrapped in banana leaves. Rich, creamy, and absolutely delicious.</p>
+                    <p><strong>Where to try:</strong> Available at most restaurants, especially in Siem Reap and Phnom Penh</p>
+                </div>
+            </div>
+
+            <div class="dish-card">
+                <img src="https://images.unsplash.com/photo-1617196034183-421b4917c92d?w=500" alt="Beef Lok Lak">
+                <div class="dish-info">
+                    <h3 class="dish-name">🥩 Beef Lok Lak</h3>
+                    <span class="spice-level spice-mild">Mild</span>
+                    <p>Stir-fried beef cubes marinated in oyster sauce and served with fresh vegetables, rice, and a lime-pepper dipping sauce. Simple yet flavorful.</p>
+                    <p><strong>Perfect for:</strong> Those new to Cambodian cuisine</p>
+                </div>
+            </div>
+
+            <div class="dish-card">
+                <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?w=500" alt="Bai Sach Chrouk">
+                <div class="dish-info">
+                    <h3 class="dish-name">🍖 Bai Sach Chrouk</h3>
+                    <span class="spice-level spice-mild">Mild</span>
+                    <p><strong>Traditional Breakfast</strong></p>
+                    <p>Grilled pork with broken rice, pickled vegetables, and a fried egg. A popular breakfast dish sold by street vendors throughout Cambodia.</p>
+                    <p><strong>Best time:</strong> Early morning (6-9 AM)</p>
+                </div>
+            </div>
+
+            <div class="dish-card">
+                <img src="https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=500" alt="Nom Banh Chok">
+                <div class="dish-info">
+                    <h3 class="dish-name">🍜 Nom Banh Chok</h3>
+                    <span class="spice-level spice-medium">Medium</span>
+                    <p><strong>Khmer Noodles</strong></p>
+                    <p>Fresh rice noodles topped with a fish-based green curry sauce and an array of fresh vegetables and herbs. A breakfast staple.</p>
+                    <p><strong>Try it at:</strong> Local markets and street stalls</p>
+                </div>
+            </div>
+
+            <div class="dish-card">
+                <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=500" alt="Spring Rolls">
+                <div class="dish-info">
+                    <h3 class="dish-name">🥬 Fresh Spring Rolls</h3>
+                    <span class="spice-level spice-mild">Mild</span>
+                    <p>Rice paper rolls filled with vegetables, herbs, rice noodles, and sometimes shrimp or pork. Served with peanut dipping sauce.</p>
+                    <p><strong>Perfect as:</strong> Light lunch or appetizer</p>
+                </div>
+            </div>
+
+            <div class="dish-card">
+                <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?w=500" alt="Kuy Teav">
+                <div class="dish-info">
+                    <h3 class="dish-name">🍲 Kuy Teav</h3>
+                    <span class="spice-level spice-mild">Mild</span>
+                    <p>Rice noodle soup with pork or seafood in a flavorful broth. Customizable with fresh herbs, lime, and chili.</p>
+                    <p><strong>Popular for:</strong> Breakfast and lunch</p>
+                </div>
+            </div>
+        </div>
+
+
+<div class="content-section">
+            <h2>🥘 Regional Specialties</h2>
+            
+            <div class="grid-2">
+                <div class="tip-box">
+                    <h3>Siem Reap Specialties</h3>
+                    <ul class="feature-list">
+                        <li><strong>Pub Street Food:</strong> International and Khmer fusion dishes</li>
+                        <li><strong>Temple Area Restaurants:</strong> Traditional Khmer cuisine</li>
+                        <li><strong>Old Market:</strong> Street food and local snacks</li>
+                        <li><strong>Fish Amok Classes:</strong> Learn to cook Cambodia's national dish</li>
+                    </ul>
+                </div>
+                
+                <div class="tip-box">
+                    <h3>Coastal Specialties (Sihanoukville/Kep)</h3>
+                    <ul class="feature-list">
+                        <li><strong>Fresh Seafood:</strong> Crab, lobster, and fish</li>
+                        <li><strong>Kep Crab:</strong> Famous pepper crab dish</li>
+                        <li><strong>Grilled Squid:</strong> Beachside BBQ specialty</li>
+                        <li><strong>Sea Urchin:</strong> Fresh from local waters</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <h2>🍹 Traditional Drinks</h2>
+            <div class="grid-3">
+                <div>
+                    <h3>🥥 Fresh Coconut</h3>
+                    <p>Refreshing young coconut water straight from the fruit, available everywhere.</p>
+                </div>
+                <div>
+                    <h3>🧃 Sugarcane Juice</h3>
+                    <p>Freshly pressed sugarcane juice, sometimes mixed with lime or kumquat.</p>
+                </div>
+                <div>
+                    <h3>☕ Cambodian Coffee</h3>
+                    <p>Strong, dark roast coffee often served with sweetened condensed milk.</p>
+                </div>
+                <div>
+                    <h3>🍺 Angkor Beer</h3>
+                    <p>Cambodia's most popular beer brand, light and refreshing.</p>
+                </div>
+                <div>
+                    <h3>🥤 Fruit Shakes</h3>
+                    <p>Blended fresh tropical fruits with ice and condensed milk.</p>
+                </div>
+                <div>
+                    <h3>🍷 Palm Wine</h3>
+                    <p>Traditional alcoholic beverage made from palm tree sap.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>🍰 Desserts & Sweets</h2>
+            
+            <ul class="feature-list">
+                <li><strong>Num Plae Ai (Cambodian Crepe):</strong> Coconut rice flour crepe filled with palm sugar and coconut</li>
+                <li><strong>Bor Bor (Rice Pudding):</strong> Sweet rice porridge with coconut milk and palm sugar</li>
+                <li><strong>Lort (Sticky Rice Cake):</strong> Colorful steamed sticky rice cakes</li>
+                <li><strong>Num Ansom Chek (Banana Sticky Rice):</strong> Banana wrapped in sticky rice and steamed in banana leaves</li>
+                <li><strong>Fresh Tropical Fruits:</strong> Mangosteen, rambutan, dragon fruit, longan, and durian</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>🏪 Where to Eat in Cambodia</h2>
+            
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-content">
+                        <h3>🍜 Street Food Stalls</h3>
+                        <p><strong>Cost:</strong> $1-3 per meal</p>
+                        <p>Authentic local flavors at unbeatable prices. Look for busy stalls with locals - that's where the best food is!</p>
+
+<p><strong>Best for:</strong> Breakfast noodles, grilled meats, fresh fruit</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>🏪 Local Restaurants</h3>
+                        <p><strong>Cost:</strong> $3-8 per meal</p>
+                        <p>Family-run establishments serving traditional Khmer dishes in a comfortable setting.</p>
+                        <p><strong>Best for:</strong> Amok, lok lak, curry dishes</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>🍽️ Fine Dining</h3>
+                        <p><strong>Cost:</strong> $15-40 per meal</p>
+                        <p>Upscale restaurants offering refined Khmer cuisine and international fusion dishes.</p>
+                        <p><strong>Best for:</strong> Special occasions, tasting menus</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="warning-box">
+            <h3>🍴 Food Safety Tips</h3>
+            <ul>
+                <li>Eat at busy establishments with high turnover</li>
+                <li>Drink bottled or purified water only</li>
+                <li>Avoid ice in rural areas unless you're sure it's made from purified water</li>
+                <li>Wash fruits and vegetables thoroughly</li>
+                <li>Choose cooked food that's served hot</li>
+                <li>Street food is generally safe if cooked fresh in front of you</li>
+                <li>Carry hand sanitizer for times when washing isn't available</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>👨‍🍳 Cooking Classes</h2>
+            <p>Want to bring Cambodian flavors home? Take a cooking class! Many restaurants and schools offer half-day or full-day courses where you'll visit local markets, learn about ingredients, and prepare authentic dishes.</p>
+            
+            <p><strong>Popular locations for cooking classes:</strong></p>
+            <ul class="feature-list">
+                <li>Siem Reap - Multiple cooking schools near Old Market</li>
+                <li>Phnom Penh - Classes combining market tours and hands-on cooking</li>
+                <li>Battambang - Farm-to-table experiences in the countryside</li>
+            </ul>
+            
+            <p><strong>Average cost:</strong> $15-35 per person including market visit, ingredients, and lunch</p>
+        </div>
+
+        <div class="info-box">
+            <h2>🌶️ Vegetarian & Dietary Options</h2>
+            <p>While traditional Cambodian cuisine features a lot of meat and fish, vegetarian options are increasingly available, especially in tourist areas. Many dishes can be adapted to vegetarian preferences.</p>
+            <p><strong>Useful phrases:</strong></p>
+            <p>• "Ot sach" (no meat)</p>
+            <p>• "Ot trey" (no fish)</p>
+            <p>• "Cheh jay" (vegetarian)</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Discover Cambodia</h3>
+                    <p>Your ultimate guide to exploring the Kingdom of Wonder</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="planning.html">Travel Planning</a></li>
+                        <li><a href="gallery.html">Photo Gallery</a></li>
+
+</ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: info@discovercambodia.com</p>
+                    <p>Follow us on social media</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Discover Cambodia. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

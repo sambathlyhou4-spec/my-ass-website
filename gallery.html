@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery - Discover Cambodia</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Internal CSS for Gallery Page */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+        
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            color: white;
+            padding: 30px 20px 15px;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+        
+        .gallery-overlay h3 {
+            color: white;
+            margin-bottom: 5px;
+            font-size: 1.2em;
+        }
+        
+        .gallery-overlay p {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+        
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 40px 0;
+        }
+        
+        .filter-btn {
+            padding: 10px 25px;
+            background: white;
+            border: 2px solid #d4a574;
+            color: #8b6f47;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+        
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: linear-gradient(135deg, #d4a574 0%, #8b6f47 100%);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🏛️ Discover Cambodia</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="angkor-wat.html">Angkor Wat</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="cuisine.html">Cuisine</a></li>
+                <li><a href="activities.html">Activities</a></li>
+                <li><a href="planning.html">Planning</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 class="section-title">Cambodia Photo Gallery</h1>
+        <p class="section-description">
+            Immerse yourself in the visual beauty of Cambodia through our curated collection 
+            of stunning photographs capturing temples, landscapes, culture, and daily life.
+        </p>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active">All Photos</button>
+            <button class="filter-btn">Temples</button>
+            <button class="filter-btn">Landscapes</button>
+            <button class="filter-btn">Culture</button>
+            <button class="filter-btn">Food</button>
+            <button class="filter-btn">People</button>
+        </div>
+
+
+<div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?w=600" alt="Angkor Wat Sunrise">
+                <div class="gallery-overlay">
+                    <h3>Angkor Wat at Dawn</h3>
+                    <p>Iconic sunrise view over the temple complex</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=600" alt="Ta Prohm Temple">
+                <div class="gallery-overlay">
+                    <h3>Ta Prohm Temple</h3>
+                    <p>Nature reclaiming ancient ruins</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1563656353898-febc9270a0f5?w=600" alt="Bayon Faces">
+                <div class="gallery-overlay">
+                    <h3>Faces of Bayon</h3>
+                    <p>Mysterious stone faces watching over Angkor</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1604421086995-33e2d6a82d10?w=600" alt="Apsara Dancer">
+                <div class="gallery-overlay">
+                    <h3>Traditional Apsara Dance</h3>
+                    <p>Graceful classical dance performance</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600" alt="Cambodian Street Food">
+                <div class="gallery-overlay">
+                    <h3>Street Food Market</h3>
+                    <p>Vibrant local cuisine and flavors</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=600" alt="Tonle Sap Lake">
+                <div class="gallery-overlay">
+                    <h3>Tonle Sap Lake</h3>
+                    <p>Southeast Asia's largest freshwater lake</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=600" alt="Rice Fields">
+                <div class="gallery-overlay">
+                    <h3>Cambodian Countryside</h3>
+                    <p>Lush green rice paddies at sunset</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1528127269322-539801943592?w=600" alt="Local Market">
+                <div class="gallery-overlay">
+                    <h3>Local Market</h3>
+                    <p>Colorful produce and daily trade</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1571566882372-1598d88abd90?w=600" alt="Elephants">
+                <div class="gallery-overlay">
+                    <h3>Elephant Sanctuary</h3>
+                    <p>Ethical elephant experiences in Mondulkiri</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=600" alt="Tropical Beach">
+                <div class="gallery-overlay">
+                    <h3>Koh Rong Islands</h3>
+                    <p>Pristine beaches and turquoise waters</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1551782450-17144efb9c50?w=600" alt="Fish Amok">
+                <div class="gallery-overlay">
+                    <h3>Fish Amok</h3>
+                    <p>Cambodia's signature dish</p>
+                </div>
+            </div>
+
+
+<div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?w=600" alt="Buddhist Monks">
+                <div class="gallery-overlay">
+                    <h3>Buddhist Monks</h3>
+                    <p>Morning alms collection ceremony</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600" alt="Bamboo Train">
+                <div class="gallery-overlay">
+                    <h3>Bamboo Train</h3>
+                    <p>Unique railway experience in Battambang</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?w=600" alt="Royal Palace">
+                <div class="gallery-overlay">
+                    <h3>Royal Palace Phnom Penh</h3>
+                    <p>Stunning Khmer architecture and golden spires</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=600" alt="Sunset Over Mekong">
+                <div class="gallery-overlay">
+                    <h3>Mekong River Sunset</h3>
+                    <p>Golden hour along Cambodia's lifeline</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600" alt="Traditional Silk">
+                <div class="gallery-overlay">
+                    <h3>Silk Weaving</h3>
+                    <p>Traditional Cambodian craft and textiles</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1617196034183-421b4917c92d?w=600" alt="Waterfall">
+                <div class="gallery-overlay">
+                    <h3>Kulen Mountain Waterfall</h3>
+                    <p>Sacred mountain and natural beauty</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=600" alt="Night Market">
+                <div class="gallery-overlay">
+                    <h3>Siem Reap Night Market</h3>
+                    <p>Vibrant evening shopping and entertainment</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>📸 Photography Tips for Cambodia</h2>
+            
+            <div class="grid-2">
+                <div>
+                    <h3>Best Times for Photography</h3>
+                    <ul class="feature-list">
+                        <li><strong>Golden Hour:</strong> 5:30-7:00 AM and 4:30-6:00 PM</li>
+                        <li><strong>Temple Sunrise:</strong> Arrive by 5:00 AM for Angkor Wat</li>
+                        <li><strong>Market Shots:</strong> Early morning (6:00-8:00 AM)</li>
+                        <li><strong>Street Photography:</strong> Late afternoon for best light</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3>Essential Gear</h3>
+                    <ul class="feature-list">
+                        <li>Wide-angle lens for temples and landscapes</li>
+                        <li>Portrait lens (50mm or 85mm) for people</li>
+                        <li>Extra batteries and memory cards</li>
+                        <li>Lightweight tripod for sunrise/sunset</li>
+                        <li>Camera bag with rain cover</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="warning-box">
+
+
+<h3>Photography Etiquette</h3>
+            <ul>
+                <li>Always ask permission before photographing people, especially monks</li>
+                <li>Respect "no photography" signs in temples and museums</li>
+                <li>Don't use flash near ancient artifacts or Buddha statues</li>
+                <li>Be mindful during religious ceremonies</li>
+                <li>Dress appropriately when visiting sacred sites</li>
+                <li>Consider tipping locals if they pose for photos ($1-2)</li>
+                <li>Never climb on temple structures for photos</li>
+            </ul>
+        </div>
+
+        <div class="info-box">
+            <h2>Share Your Cambodia Photos!</h2>
+            <p>Captured your own amazing Cambodia moments? We'd love to see them! Share your photos with us on social media using #DiscoverCambodia</p>
+            <p style="margin-top: 20px;">Follow us: Instagram • Facebook • Twitter • Pinterest</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Discover Cambodia</h3>
+                    <p>Your ultimate guide to exploring the Kingdom of Wonder</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="planning.html">Travel Planning</a></li>
+                        <li><a href="gallery.html">Photo Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: info@discovercambodia.com</p>
+                    <p>Follow us on social media</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Discover Cambodia. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
